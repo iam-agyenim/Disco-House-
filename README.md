@@ -66,4 +66,4 @@ top of `code.py`.
 problems: echoes bouncing around the tent, the photocell reading backwards
 (`FLIP_PHOTOCELL`), "no echo" readings. Say which of these actually happened.)
 
-Built with help from AI coding assistants.
+`TODO(you):` if you used AI coding assistants on this, add the line "Built with help from AI coding assistants."
